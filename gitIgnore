@@ -1,0 +1,11 @@
+# --- General / OS --- .DS_Store Thumbs.db .vscode/ .idea/ # --- Dependency
+Folders --- # Matches node_modules in both frontend/ and backend/ node_modules/
+jspm_packages/ # --- Environment & Secrets --- # Crucial to keep these out of
+version control .env .env.local .env.development.local .env.test.local
+.env.production.local *.env # --- Frontend (e.g., React, Vue, Next.js) ---
+/frontend/build/ /frontend/dist/ /frontend/.next/ /frontend/out/ *.log
+npm-debug.log* yarn-debug.log* yarn-error.log* # --- Backend (e.g., Node.js,
+Express, Python) --- /backend/dist/ /backend/out/ /backend/logs/ /backend/*.log
+/backend/pids /backend/lib-cov /backend/coverage /backend/.nyc_output # Python
+specific (if backend is Python) /backend/__pycache__/ /backend/*.py[cod]
+/backend/*$py.class /backend/venv/ /backend/env/
